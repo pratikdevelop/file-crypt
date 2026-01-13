@@ -1,0 +1,16 @@
+[package]
+name = "file-crypt"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aes-gcm = "0.10"           # AES-256-GCM – authenticated encryption
+rand = { version = "0.8", features = ["getrandom"] }  # secure random numbers
+pbkdf2 = { version = "0.12", features = ["simple", "std"] }
+clap = { version = "4.5", features = ["derive"] }     # nice CLI arguments
+rpassword = "7.3"          # hidden password input
+zeroize = "1.8"            # important: clean sensitive memory
+anyhow = "1.0"  
+chacha20poly1305 = "0.10.1"
+indicatif = "0.18.3"
+argon2 = "0.5.3"
